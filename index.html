@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Lalezar&family=Niconne&family=Roboto:ital,wght@0,100..900;1,100..900&family=Vazirmatn:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Game</title>
+  </head>
+  <body>
+    <section class="container">
+      <div class="game-btns">
+        <button id="start-game" onclick="startGame()">شروع</button>
+        <button id="start-new-game" onclick="reset()">شروع دست جدید</button>
+      </div>
+      <div class="game-panel">
+        <div id="you">
+          <h2>شما</h2>
+          <button id="sang" onclick="sang()">سنگ</button>
+          <button id="kaghaz" onclick="kaghaz()">کاغذ</button>
+          <button id="gheychi" onclick="gheychi()">قیچی</button>
+          <p id="you-desc">
+            انتخاب شما <br />
+            <span id="you-selected">سنگ</span>
+          </p>
+          <p id="you-score">امتیاز: 0</p>
+        </div>
+        <div id="computer">
+          <h2>کامپیوتر</h2>
+          <button id="select-com" onclick="selectComputer()">
+            انتخاب (سنگ، کاغذ، قیچی)
+          </button>
+          <p id="com-desc">
+            <span id="com-span1">کامپیوتر انتخاب کرد </span> <br />
+            <span id="com-span2">حالا نوبت شماست</span>
+          </p>
+          <p id="com-score">امتیاز: 0</p>
+        </div>
+      </div>
+    </section>
+  </body>
+  <script src="./index.js"></script>
+</html>

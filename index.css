@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Vazirmatn", sans-serif;
+  background-color: blanchedalmond;
+}
+
+button {
+  font-family: "Vazirmatn", sans-serif;
+}
+
+.container {
+  width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.game-panel {
+  display: flex;
+  align-items: center;
+  border: solid 1px red ;
+  padding: 20px;
+  gap: 5px;
+}
+
+.game-btns {
+  margin: 50px;
+  display: flex;
+  justify-content: space-between;
+}
+
+#start-game,
+#start-new-game {
+  background-color: aquamarine;
+  border: 0;
+  padding: 10px;
+  border-radius: 15px ;
+  font-size: 24px;
+}
+
+#start-game:hover,
+#start-new-game:hover {
+  background-color: rgb(127, 255, 165);
+}
+
+#you {
+  width: 250px;
+  padding: 20px;
+  border: solid 1px black;
+}
+
+#computer {
+  width: 250px;
+  padding: 20px;
+  border: solid 1px black;
+}
